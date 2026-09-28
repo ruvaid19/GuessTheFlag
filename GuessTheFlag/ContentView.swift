@@ -13,7 +13,7 @@ struct FlagImage: View {
     var body: some View {
         Image(imageName)
             .clipShape(.capsule)
-            .shadow(radius: 5)
+            .shadow(radius: 4)
     }
 }
 
