@@ -96,7 +96,7 @@ struct ContentView: View {
                                     selectedFlag == number ? 1.05 : selectedFlag == nil ? 1 : 0.8
                                 )
                                 .opacity(
-                                    selectedFlag == nil || selectedFlag == number ? 1 : 0.25
+                                    selectedFlag == nil || selectedFlag == number ? 1 : 0.30
                                 )
                         }
                         .disabled(selectedFlag != nil)
